@@ -1,4 +1,4 @@
 pathlib
-bibtexparser
+bibtexparser==1.4.4
 numpy
 pandas
